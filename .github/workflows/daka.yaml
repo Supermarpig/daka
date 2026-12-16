@@ -1,9 +1,6 @@
 name: Daka
 
 on:
-  schedule:
-    - cron: '45 23 * * *'
-    - cron: '23 11 * * *'
   workflow_dispatch:
     inputs:
       punch_type:
